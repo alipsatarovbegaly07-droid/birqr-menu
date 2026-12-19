@@ -1,0 +1,19 @@
+name: Unpack site
+on: push
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          [ -f birqr-menu.zip ] || exit 0
+          unzip -o birqr-menu.zip
+          cp -r birqr-menu/. .
+          rm -rf birqr-menu birqr-menu.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Unpack site files"
+          git push
