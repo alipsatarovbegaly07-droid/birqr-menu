@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>IhsanET меню</title>
+<meta name="description" content="Концепт цифрового меню по QR-коду. Не официальный сайт кафе.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111111">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=3">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<header>
+  <div class="top"><b class="logo">IhsanET</b><small id="concept"></small>
+    <input id="q" type="search" autocomplete="off">
+    <select id="lang" aria-label="Тил / Язык / Language"><option value="0">KG</option><option value="1">RU</option><option value="2">EN</option><option value="3">TR</option><option value="4">DE</option></select></div>
+  <nav id="nav"></nav>
+</header>
+<button id="hero"><span id="heroStage"><img id="heroImg" alt=""></span><span class="ht"><b id="heroN"></b><i id="heroP"></i></span></button>
+<main id="menu"></main>
+<footer id="foot"></footer>
+<button id="bar" hidden><span id="bl"></span><b id="bs"></b></button>
+<dialog id="dlg"></dialog>
+<canvas id="cv" hidden aria-hidden="true"></canvas>
+<script src="js/menu-data.js?v=3"></script>
+<script src="js/app.js?v=3"></script>
+<script src="js/burger3d.js?v=3"></script>
+</body>
+</html>
